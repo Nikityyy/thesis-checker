@@ -1,0 +1,5 @@
+flask
+newspaper4k
+lxml_html_clean
+beautifulsoup4
+curl_cffi
